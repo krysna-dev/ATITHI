@@ -43,7 +43,7 @@ ATITHI addresses these pain points through a structured, self-paced digital dini
 
 ---
 
-## Project Objectives
+### Project Objectives
 
 1. **Simplify Ordering:** Enable guests to browse and place orders directly from their phone via table QR access.
 2. **Improve Menu Discovery:** Present categories, pricing, and item details cleanly for fast scanning.
@@ -54,7 +54,7 @@ ATITHI addresses these pain points through a structured, self-paced digital dini
 
 ---
 
-## Target Users
+### Target Users
 
 | User Group | Primary Needs | Current Scope |
 | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ ATITHI addresses these pain points through a structured, self-paced digital dini
 
 ---
 
-## Core User Journey
+### Core User Journey
 
 The guest experience is structured around six clear stages:
 
