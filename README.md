@@ -1,4 +1,4 @@
-## ATITHI : Guest-First Restaurant Ordering & Dining Experience
+# ATITHI : Guest-First Restaurant Ordering & Dining Experience
 
 <p align="center">
   <img src="assets/previews/atithi-preview.png" alt="ATITHI Project Preview" width="100%" />
